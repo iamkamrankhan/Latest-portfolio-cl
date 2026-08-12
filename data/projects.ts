@@ -95,7 +95,7 @@ export const projects: Project[] = [
     tags: ["Website Redesign", "UX Audit", "Information Architecture"],
     summary:
       "A UX overhaul of the All India Police Sports Control Board's website, rebuilding its information architecture and navigation for clarity, discoverability, and scale.",
-    coverImage: { type: "image", src: "/image/aipscb-website/hero/hero-image.png", alt: "AIPSCB website redesign cover" },
+    coverImage: { type: "image", src: "/image/Project-img/Project004.webp", alt: "AIPSCB website redesign cover" },
     color: "#FFA500",
     featured: true,
     order: 4,
