@@ -106,7 +106,7 @@ export function PageLoader({ progress }: PageLoaderProps) {
       <div className="relative z-10 flex justify-end">
         <motion.span
           style={reducedMotion ? undefined : { filter: blurFilter }}
-          className="font-sans text-[26vw] font-light leading-none text-[#777] opacity-40 sm:text-[15vw] md:text-[8vw]"
+          className="font-sans text-[36.4vw] font-light leading-none text-[#777] opacity-40 sm:text-[21vw] md:text-[11.2vw]"
         >
           {String(displayValue).padStart(2, "0")}%
         </motion.span>
@@ -120,7 +120,7 @@ export function PageLoader({ progress }: PageLoaderProps) {
             animate={reducedMotion ? { opacity: 1 } : { y: "0%", opacity: 1, filter: "blur(0px)" }}
             exit={reducedMotion ? { opacity: 0 } : { y: "-40%", opacity: 0, filter: "blur(6px)" }}
             transition={{ duration: 0.6, ease: easePremium }}
-            className="block font-display text-[22vw] font-extrabold leading-[0.82] tracking-tight text-fg sm:text-[14vw] md:text-[8vw]"
+            className="block font-display text-[30.8vw] font-extrabold leading-[0.82] tracking-tight text-fg sm:text-[19.6vw] md:text-[11.2vw]"
           >
             {word}
           </motion.span>
