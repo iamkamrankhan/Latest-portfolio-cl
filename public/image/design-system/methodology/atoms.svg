@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="124" height="124" viewBox="0 0 124 124" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Atom-icon 1" clip-path="url(#clip0_0_4)">
+<path id="Vector" d="M62 123C95.6894 123 123 95.6894 123 62C123 28.3106 95.6894 1 62 1C28.3106 1 1 28.3106 1 62C1 95.6894 28.3106 123 62 123Z" stroke="white" stroke-width="2"/>
+<path id="Vector_2" d="M62 87C75.8071 87 87 75.8071 87 62C87 48.1929 75.8071 37 62 37C48.1929 37 37 48.1929 37 62C37 75.8071 48.1929 87 62 87Z" fill="#A875EB"/>
+<path id="Vector_3" d="M105 29.6602C110.523 29.6602 115 25.183 115 19.6602C115 14.1374 110.523 9.6602 105 9.6602C99.4772 9.6602 95 14.1374 95 19.6602C95 25.183 99.4772 29.6602 105 29.6602Z" fill="#A875EB"/>
+</g>
+<defs>
+<clipPath id="clip0_0_4">
+<rect width="124" height="124" fill="white"/>
+</clipPath>
+</defs>
+</svg>
